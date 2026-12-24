@@ -3,8 +3,8 @@ uvicorn[standard]==0.30.6
 pydantic==2.13.5
 pydantic-settings==2.15.0
 
-langgraph==1.2.11
-langgraph-checkpoint-postgres==3.1.2
+langgraph==1.2.14
+langgraph-checkpoint-postgres==3.1.3
 langchain-core==1.6.2
 
 celery==5.4.0
@@ -17,14 +17,13 @@ psycopg[binary]==3.2.2
 alembic==1.13.2
 pgvector==0.3.4
 
-litellm==1.100.0
+litellm==1.100.4
 duckduckgo-search==6.2.13
 httpx==0.28.1
 playwright==1.47.0
 
 markdown==3.7
-weasyprint==62.3
-pydyf==0.11.0  # weasyprint 62.3 needs pydyf<0.12; unpinned resolves to 0.12+ which drops Stream.transform()
+weasyprint==70.0
 
 prometheus-client==0.20.0
 flower==2.0.1
