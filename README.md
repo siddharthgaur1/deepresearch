@@ -17,11 +17,13 @@ running end to end on your own machine for $0, no paid API required.
 
 ## Demo
 
-![DeepResearch agent feed and report](docs/screenshots/demo.gif)
+![DeepResearch: asking a question, the job page, and the cited report](docs/screenshots/demo.gif)
+
+<sub>The report is a saved result of a real eval run, served to the current frontend by a small replay server. Waiting time is cut.</sub>
 
 | Submit a query | Live agent feed | Cited report |
 |---|---|---|
-| ![Home](docs/screenshots/01-home.png) | ![Job feed](docs/screenshots/03-job-feed.png) | ![Report](docs/screenshots/04-report.png) |
+| ![Home](docs/screenshots/01-home.png) | ![Job page](docs/screenshots/03-job-feed.png) | ![Report](docs/screenshots/04-report.png) |
 
 | Celery tasks (Flower) | Metrics (Grafana) |
 |---|---|

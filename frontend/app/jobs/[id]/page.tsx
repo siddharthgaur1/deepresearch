@@ -21,10 +21,10 @@ export default function JobPage() {
   }
 
   return (
-    <div className="flex flex-col gap-6">
+    <div className="flex flex-col gap-8">
       <div>
-        <h1 className="text-xl font-semibold">{job?.query ?? "Loading…"}</h1>
-        <p className="text-sm text-neutral-500 mt-1">Job {id}</p>
+        <h1 className="max-w-[24ch] text-3xl leading-tight sm:text-4xl">{job?.query ?? "Loading…"}</h1>
+        <p className="mt-3 text-sm text-muted">Job {id}</p>
       </div>
 
       {job && <ProgressBar status={job.status} />}
@@ -32,18 +32,18 @@ export default function JobPage() {
       {job && job.status !== "done" && job.status !== "failed" && job.status !== "cancelled" && (
         <button
           onClick={() => cancelJob(id)}
-          className="self-start text-sm rounded-md border border-red-800 text-red-400 px-3 py-1.5 hover:bg-red-950"
+          className="self-start rounded-full border border-edge px-4 py-2 text-sm hover:border-red-300 hover:text-red-300"
         >
-          Cancel
+          Cancel job
         </button>
       )}
 
-      {job?.error && <p className="text-sm text-red-400">{job.error}</p>}
+      {job?.error && <p className="text-sm text-red-300">{job.error}</p>}
 
       <AgentFeed jobId={id} />
 
       {job && (
-        <p className="text-xs text-neutral-500">
+        <p className="text-sm tabular-nums text-muted">
           {job.total_tokens.toLocaleString()} tokens · ${job.total_cost_usd.toFixed(4)}
         </p>
       )}
